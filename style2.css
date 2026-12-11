@@ -1,0 +1,206 @@
+/*body {
+    background-color: rgb(240, 207, 149);
+}
+header {
+    font-size: 90px;
+    background-color: rgb(244, 220, 186);
+    font-style: italic;
+    text-align: center;
+}
+h2 { 
+    font-size: 40px;
+    font-family:cursive;
+
+}
+/* POSITION AND LAYOUT #8 */
+
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: black;
+    font-family: cursive;
+    font-size: 70px;
+
+}
+
+/* BANNER SECTION */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    max-width: 100%;
+    display: block;
+}
+
+.banner .welcome {
+    background-color: #800000;
+    color: antiquewhite;
+    padding: 20px;
+    position: absolute;
+    right: 0;
+    top: 20px;
+    text-align: center;
+}
+
+.banner .welcome h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.banner .welcome span {
+    font-size: 1.3em;
+}
+
+/* NAV BAR */
+.main-nav {
+    background-color: antiquewhite;
+    padding: 15px;
+}
+
+.main-nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+.main-nav a.join {
+    color: blue;
+}
+
+/* MAIN CONTENT */
+main {
+    max-width: 1200px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+article h2 {
+    color: black;
+}
+
+article p {
+    line-height: 1.5;
+    color: #333;
+}
+
+
+.images {
+    list-style-type: none;
+    padding: 0;
+    margin: 30px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.images li {
+    flex: 1;
+}
+
+.images img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+section.join {
+    background-color: antiquewhite;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+section.join h2 {
+    color: #800000;
+    font-size: 30px;
+}
+
+section.join p {
+    line-height: 1.5;
+}
+
+section.join input {
+    padding: 12px;
+    width: 250px;
+    border: 2px solid #800000;
+    border-radius: 5px;
+}
+
+
+footer {
+    background-color: #800000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* psuedo classes */
+
+.main-nav li a:hover {
+    text-decoration: underline;
+    color: red;
+}
+
+.images li {
+    transition: transform 0.3s ease;
+}
+
+.images li:hover {
+    transform: translateY(-4px);
+}
+form input:focus{
+    border : 4px dashed coral;
+    outline: none;
+}
+form input:valid{
+    border: 4px solid green;
+}
+article p::first-line{
+    font-weight: bold;
+}
+
+/* Responsive styled*/
+@media screen and (max-width: 560px) {
+
+    nav li {
+        font-size: 20px;
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    header {
+        position: relative;
+    }
+
+    nav {
+        top: 0;
+    }
+
+}
